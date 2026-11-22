@@ -37,6 +37,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;text-a
 .rule b{display:block;color:var(--yellow);margin-bottom:4px}
 @media(max-width:760px){.olympiad-groups,.olympiad-venues{grid-template-columns:1fr}.rule-grid{grid-template-columns:1fr}}
 
+.our-team td{font-weight:800;color:var(--yellow)}
 </style></head><body>
 <header><div class="brand"><div class="mark"><img src="logo-amoros.jpg" alt="Escudo Marianistas Amorós"></div><div><h1>MARIANISTAS AMORÓS ALEVÍN 2º AÑO</h1><p>Baloncesto · Temporada 2026–2027 · Panel estadístico</p></div></div></header>
 <main>
@@ -56,16 +57,9 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;text-a
 
 <section id="clasificacion" class="hidden">
 <div class="row"><h2 class="section-title" style="margin-top:0">Clasificación · Liga fase 1</h2><span class="badge">Temporada 2026/2027</span></div>
-<div class="card"><p class="note" style="margin-top:0">Datos de la hoja «RESULTADOS», rango O1:AB8 del Excel proporcionado.</p><div class="table-wrap"><table><thead><tr>
+<div class="card"><p class="note" style="margin-top:0">Clasificación cargada desde <strong>clasificacion.json</strong>, generado a partir de la hoja «RESULTADOS» del Excel. Al actualizar el Excel, basta con sustituir este JSON.</p><div class="table-wrap"><table><thead><tr>
 <th>Pos.</th><th>Equipo</th><th>Puntos</th><th>PJ</th><th>PG</th><th>PP</th><th>PE</th><th>% PG</th><th>PPP</th><th>PCPP</th><th>Dif. P.</th><th>PPP %</th><th>PCPP %</th><th>Dif. P. %</th>
-</tr></thead><tbody>
-<tr><td>1</td><td>GRUPO EGIDO PINTOBASKET(51)</td><td>10</td><td>5</td><td>5</td><td>0</td><td>0</td><td>100%</td><td>363</td><td>134</td><td>229</td><td>72,6</td><td>26,8</td><td>45,8</td></tr>
-<tr><td>2</td><td>PARLA BASKET 2015 (72)</td><td>6</td><td>5</td><td>3</td><td>2</td><td>0</td><td>60%</td><td>346</td><td>259</td><td>87</td><td>69,2</td><td>51,8</td><td>17,4</td></tr>
-<tr><td>3</td><td>BALONCESTO ARISTOS B(81)</td><td>6</td><td>5</td><td>3</td><td>2</td><td>0</td><td>60%</td><td>273</td><td>249</td><td>24</td><td>54,6</td><td>49,8</td><td>4,8</td></tr>
-<tr><td><b>4</b></td><td><b>MARIANISTAS AMOROS(42)</b></td><td><b>4</b></td><td>4</td><td>2</td><td>2</td><td>0</td><td>50%</td><td>201</td><td>179</td><td>22</td><td>50,25</td><td>44,75</td><td>5,5</td></tr>
-<tr><td>5</td><td>FENIX BASKET BOADILLA(35)</td><td>2</td><td>4</td><td>1</td><td>3</td><td>0</td><td>25%</td><td>153</td><td>263</td><td>-110</td><td>38,25</td><td>65,75</td><td>-27,5</td></tr>
-<tr><td>6</td><td>VILLA DE ALGETE(??)</td><td>0</td><td>5</td><td>0</td><td>5</td><td>0</td><td>0%</td><td>40</td><td>292</td><td>-252</td><td>8</td><td>58,4</td><td>-50,4</td></tr>
-</tbody></table></div></div></section>
+</tr></thead><tbody id="classificationTable"><tr><td colspan="14">Cargando clasificación…</td></tr></tbody></table></div></div></section>
 
 <section id="olimpiada" class="hidden">
   <div class="row">
@@ -122,6 +116,26 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;text-a
 </main><footer>Consulta pública mediante enlace · Datos de referencia del Excel proporcionado</footer>
 <script>
 let DATA;
+
+async function loadClassification(){
+  const body=document.getElementById('classificationTable');
+  if(!body) return;
+  const fmtClass=n=>Number(n||0).toLocaleString('es-ES',{maximumFractionDigits:2});
+  try{
+    const response=await fetch('./clasificacion.json');
+    if(!response.ok) throw new Error('No se pudo cargar clasificacion.json');
+    const rows=await response.json();
+    body.innerHTML=rows.map(r=>{
+      const own=String(r.team||'').toUpperCase().includes('MARIANISTAS AMOROS');
+      return `<tr class="${own?'our-team':''}"><td>${r.position}</td><td>${r.team}</td><td>${r.points}</td><td>${r.played}</td><td>${r.wins}</td><td>${r.losses}</td><td>${r.draws}</td><td>${fmtClass(r.winPct*100)}%</td><td>${fmtClass(r.scored)}</td><td>${fmtClass(r.conceded)}</td><td>${fmtClass(r.difference)}</td><td>${fmtClass(r.scoredAvg)}</td><td>${fmtClass(r.concededAvg)}</td><td>${fmtClass(r.differenceAvg)}</td></tr>`;
+    }).join('');
+  }catch(error){
+    body.innerHTML='<tr><td colspan="14">No se pudo cargar la clasificación. Comprueba que clasificacion.json está en la raíz del repositorio.</td></tr>';
+    console.error(error);
+  }
+}
+
+loadClassification();
 const dataReady = fetch('./data.json').then(r=>{if(!r.ok) throw new Error('No se pudo cargar data.json'); return r.json();}).then(data=>{DATA=data; renderApp();}).catch(err=>{document.body.insertAdjacentHTML('afterbegin','<div style="padding:16px;background:#7f1d1d;color:white">No se pudieron cargar las estadísticas. Comprueba que data.json está en la raíz del repositorio.</div>'); console.error(err);});
 function renderApp(){
 const $ = id => document.getElementById(id);
