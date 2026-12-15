@@ -1,0 +1,1063 @@
+{
+  "year": 2025,
+  "date": "2025-06-01",
+  "venue": "Veritas · Pozuelo",
+  "category": "Benjamines",
+  "groups": [
+    {
+      "name": "A",
+      "teams": [
+        "ESTUDIO BLANCO",
+        "SAUCES MORALEJA",
+        "STA Mª DEL PILAR NARANJA",
+        "TRINITY"
+      ],
+      "standings": [
+        [
+          1,
+          "ESTUDIO BLANCO",
+          9
+        ],
+        [
+          2,
+          "SAUCES MORALEJA",
+          7
+        ],
+        [
+          3,
+          "TRINITY",
+          5
+        ],
+        [
+          4,
+          "STA Mª DEL PILAR NARANJA",
+          3
+        ]
+      ],
+      "matches": [
+        {
+          "home": "ESTUDIO BLANCO",
+          "away": "SAUCES MORALEJA",
+          "homeScore": 29,
+          "awayScore": 6,
+          "time": "09:00",
+          "court": 1,
+          "number": null
+        },
+        {
+          "home": "STA Mª DEL PILAR NARANJA",
+          "away": "TRINITY",
+          "homeScore": 1,
+          "awayScore": 22,
+          "time": "10:00",
+          "court": 1,
+          "number": null
+        },
+        {
+          "home": "ESTUDIO BLANCO",
+          "away": "STA Mª DEL PILAR NARANJA",
+          "homeScore": 33,
+          "awayScore": 0,
+          "time": "11:00",
+          "court": 4,
+          "number": null
+        },
+        {
+          "home": "SAUCES MORALEJA",
+          "away": "TRINITY",
+          "homeScore": 7,
+          "awayScore": 6,
+          "time": "12:00",
+          "court": 4,
+          "number": null
+        },
+        {
+          "home": "ESTUDIO BLANCO",
+          "away": "TRINITY",
+          "homeScore": 16,
+          "awayScore": 9,
+          "time": "15:00",
+          "court": 1,
+          "number": null
+        },
+        {
+          "home": "SAUCES MORALEJA",
+          "away": "STA Mª DEL PILAR NARANJA",
+          "homeScore": 17,
+          "awayScore": 8,
+          "time": "16:00",
+          "court": 1,
+          "number": null
+        }
+      ]
+    },
+    {
+      "name": "B",
+      "teams": [
+        "CORAZONISTAS",
+        "LICEO FRANCES",
+        "LOS NARANJOS",
+        "PATROCINIO SAN JOSE"
+      ],
+      "standings": [
+        [
+          1,
+          "PATROCINIO SAN JOSE",
+          9
+        ],
+        [
+          2,
+          "LICEO FRANCES",
+          7
+        ],
+        [
+          3,
+          "CORAZONISTAS",
+          5
+        ],
+        [
+          4,
+          "LOS NARANJOS",
+          3
+        ]
+      ],
+      "matches": [
+        {
+          "home": "PATROCINIO SAN JOSE",
+          "away": "LICEO FRANCES",
+          "homeScore": 42,
+          "awayScore": 4,
+          "time": "09:00",
+          "court": 2,
+          "number": null
+        },
+        {
+          "home": "CORAZONISTAS",
+          "away": "LOS NARANJOS",
+          "homeScore": 44,
+          "awayScore": 4,
+          "time": "10:00",
+          "court": 2,
+          "number": null
+        },
+        {
+          "home": "PATROCINIO SAN JOSE",
+          "away": "CORAZONISTAS",
+          "homeScore": 27,
+          "awayScore": 14,
+          "time": "11:00",
+          "court": 5,
+          "number": null
+        },
+        {
+          "home": "LICEO FRANCES",
+          "away": "LOS NARANJOS",
+          "homeScore": 24,
+          "awayScore": 4,
+          "time": "12:00",
+          "court": 5,
+          "number": null
+        },
+        {
+          "home": "PATROCINIO SAN JOSE",
+          "away": "LOS NARANJOS",
+          "homeScore": 51,
+          "awayScore": 4,
+          "time": "15:00",
+          "court": 2,
+          "number": null
+        },
+        {
+          "home": "LICEO FRANCES",
+          "away": "CORAZONISTAS",
+          "homeScore": 29,
+          "awayScore": 21,
+          "time": "16:00",
+          "court": 2,
+          "number": null
+        }
+      ]
+    },
+    {
+      "name": "C",
+      "teams": [
+        "BRITISH COUNCIL",
+        "KINGS COLLEGE",
+        "COLEGIO MADRID",
+        "SAN AGUSTIN BLANCO"
+      ],
+      "standings": [
+        [
+          1,
+          "SAN AGUSTIN BLANCO",
+          8
+        ],
+        [
+          2,
+          "COLEGIO MADRID",
+          8
+        ],
+        [
+          3,
+          "BRITISH COUNCIL",
+          5
+        ],
+        [
+          4,
+          "KINGS COLLEGE",
+          3
+        ]
+      ],
+      "matches": [
+        {
+          "home": "SAN AGUSTIN BLANCO",
+          "away": "BRITISH COUNCIL",
+          "homeScore": 19,
+          "awayScore": 12,
+          "time": "09:00",
+          "court": 3,
+          "number": null
+        },
+        {
+          "home": "KINGS COLLEGE",
+          "away": "COLEGIO MADRID",
+          "homeScore": 2,
+          "awayScore": 38,
+          "time": "10:00",
+          "court": 3,
+          "number": null
+        },
+        {
+          "home": "SAN AGUSTIN BLANCO",
+          "away": "KINGS COLLEGE",
+          "homeScore": 43,
+          "awayScore": 2,
+          "time": "11:00",
+          "court": 6,
+          "number": null
+        },
+        {
+          "home": "BRITISH COUNCIL",
+          "away": "COLEGIO MADRID",
+          "homeScore": 14,
+          "awayScore": 27,
+          "time": "12:00",
+          "court": 6,
+          "number": null
+        },
+        {
+          "home": "SAN AGUSTIN BLANCO",
+          "away": "COLEGIO MADRID",
+          "homeScore": 14,
+          "awayScore": 14,
+          "time": "15:00",
+          "court": 3,
+          "number": null
+        },
+        {
+          "home": "BRITISH COUNCIL",
+          "away": "KINGS COLLEGE",
+          "homeScore": 24,
+          "awayScore": 8,
+          "time": "16:00",
+          "court": 3,
+          "number": null
+        }
+      ]
+    },
+    {
+      "name": "D",
+      "teams": [
+        "AMOROS",
+        "ESTUDIO AZUL",
+        "JOYFE",
+        "NEWMAN"
+      ],
+      "standings": [
+        [
+          1,
+          "AMOROS",
+          9
+        ],
+        [
+          2,
+          "ESTUDIO AZUL",
+          7
+        ],
+        [
+          3,
+          "NEWMAN",
+          5
+        ],
+        [
+          4,
+          "JOYFE",
+          3
+        ]
+      ],
+      "matches": [
+        {
+          "home": "JOYFE",
+          "away": "AMOROS",
+          "homeScore": 10,
+          "awayScore": 23,
+          "time": "09:00",
+          "court": 4,
+          "number": null
+        },
+        {
+          "home": "NEWMAN",
+          "away": "ESTUDIO AZUL",
+          "homeScore": 3,
+          "awayScore": 23,
+          "time": "10:00",
+          "court": 4,
+          "number": null
+        },
+        {
+          "home": "JOYFE",
+          "away": "NEWMAN",
+          "homeScore": 8,
+          "awayScore": 12,
+          "time": "11:00",
+          "court": 1,
+          "number": null
+        },
+        {
+          "home": "AMOROS",
+          "away": "ESTUDIO AZUL",
+          "homeScore": 24,
+          "awayScore": 14,
+          "time": "12:00",
+          "court": 1,
+          "number": null
+        },
+        {
+          "home": "JOYFE",
+          "away": "ESTUDIO AZUL",
+          "homeScore": 6,
+          "awayScore": 27,
+          "time": "15:00",
+          "court": 4,
+          "number": null
+        },
+        {
+          "home": "AMOROS",
+          "away": "NEWMAN",
+          "homeScore": 19,
+          "awayScore": 8,
+          "time": "16:00",
+          "court": 4,
+          "number": null
+        }
+      ]
+    },
+    {
+      "name": "E",
+      "teams": [
+        "STA Mª DEL PILAR BLANCO",
+        "CABRINI",
+        "ESTUDIO AMARILLO",
+        "VERITAS"
+      ],
+      "standings": [
+        [
+          1,
+          "VERITAS",
+          9
+        ],
+        [
+          2,
+          "ESTUDIO AMARILLO",
+          7
+        ],
+        [
+          3,
+          "CABRINI",
+          5
+        ],
+        [
+          4,
+          "STA Mª DEL PILAR BLANCO",
+          3
+        ]
+      ],
+      "matches": [
+        {
+          "home": "ESTUDIO AMARILLO",
+          "away": "STA Mª DEL PILAR BLANCO",
+          "homeScore": 24,
+          "awayScore": 10,
+          "time": "09:00",
+          "court": 5,
+          "number": null
+        },
+        {
+          "home": "VERITAS",
+          "away": "CABRINI",
+          "homeScore": 35,
+          "awayScore": 0,
+          "time": "10:00",
+          "court": 5,
+          "number": null
+        },
+        {
+          "home": "VERITAS",
+          "away": "ESTUDIO AMARILLO",
+          "homeScore": 30,
+          "awayScore": 6,
+          "time": "11:00",
+          "court": 2,
+          "number": null
+        },
+        {
+          "home": "CABRINI",
+          "away": "STA Mª DEL PILAR BLANCO",
+          "homeScore": 34,
+          "awayScore": 12,
+          "time": "12:00",
+          "court": 2,
+          "number": null
+        },
+        {
+          "home": "VERITAS",
+          "away": "STA Mª DEL PILAR BLANCO",
+          "homeScore": 23,
+          "awayScore": 8,
+          "time": "15:00",
+          "court": 5,
+          "number": null
+        },
+        {
+          "home": "CABRINI",
+          "away": "ESTUDIO AMARILLO",
+          "homeScore": 8,
+          "awayScore": 10,
+          "time": "16:00",
+          "court": 5,
+          "number": null
+        }
+      ]
+    },
+    {
+      "name": "F",
+      "teams": [
+        "EL VALLE SANCHINARRO",
+        "MIRASUR SCHOOL",
+        "NILE",
+        "SAN AGUSTIN AZUL"
+      ],
+      "standings": [
+        [
+          1,
+          "SAN AGUSTIN AZUL",
+          9
+        ],
+        [
+          2,
+          "EL VALLE SANCHINARRO",
+          7
+        ],
+        [
+          3,
+          "NILE",
+          5
+        ],
+        [
+          4,
+          "MIRASUR SCHOOL",
+          3
+        ]
+      ],
+      "matches": [
+        {
+          "home": "EL VALLE SANCHINARRO",
+          "away": "MIRASUR SCHOOL",
+          "homeScore": 25,
+          "awayScore": 20,
+          "time": "09:00",
+          "court": 6,
+          "number": null
+        },
+        {
+          "home": "NILE",
+          "away": "SAN AGUSTIN AZUL",
+          "homeScore": 2,
+          "awayScore": 34,
+          "time": "10:00",
+          "court": 6,
+          "number": null
+        },
+        {
+          "home": "EL VALLE SANCHINARRO",
+          "away": "NILE",
+          "homeScore": 18,
+          "awayScore": 17,
+          "time": "11:00",
+          "court": 3,
+          "number": null
+        },
+        {
+          "home": "MIRASUR SCHOOL",
+          "away": "SAN AGUSTIN AZUL",
+          "homeScore": 11,
+          "awayScore": 30,
+          "time": "12:00",
+          "court": 3,
+          "number": null
+        },
+        {
+          "home": "EL VALLE SANCHINARRO",
+          "away": "SAN AGUSTIN AZUL",
+          "homeScore": 9,
+          "awayScore": 28,
+          "time": "15:00",
+          "court": 6,
+          "number": null
+        },
+        {
+          "home": "MIRASUR SCHOOL",
+          "away": "NILE",
+          "homeScore": 4,
+          "awayScore": 12,
+          "time": "16:00",
+          "court": 6,
+          "number": null
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    [
+      1,
+      "PATROCINIO SAN JOSE",
+      9,
+      3,
+      3,
+      0,
+      0,
+      120,
+      22,
+      98
+    ],
+    [
+      2,
+      "VERITAS",
+      9,
+      3,
+      3,
+      0,
+      0,
+      88,
+      14,
+      74
+    ],
+    [
+      3,
+      "SAN AGUSTIN AZUL",
+      9,
+      3,
+      3,
+      0,
+      0,
+      92,
+      22,
+      70
+    ],
+    [
+      4,
+      "ESTUDIO BLANCO",
+      9,
+      3,
+      3,
+      0,
+      0,
+      78,
+      15,
+      63
+    ],
+    [
+      5,
+      "AMOROS",
+      9,
+      3,
+      3,
+      0,
+      0,
+      66,
+      32,
+      34
+    ],
+    [
+      6,
+      "SAN AGUSTIN BLANCO",
+      8,
+      3,
+      2,
+      0,
+      1,
+      76,
+      28,
+      48
+    ],
+    [
+      7,
+      "COLEGIO MADRID",
+      8,
+      3,
+      2,
+      0,
+      1,
+      79,
+      30,
+      49
+    ],
+    [
+      8,
+      "ESTUDIO AZUL",
+      7,
+      3,
+      2,
+      1,
+      0,
+      64,
+      33,
+      31
+    ],
+    [
+      9,
+      "ESTUDIO AMARILLO",
+      7,
+      3,
+      2,
+      1,
+      0,
+      40,
+      48,
+      -8
+    ],
+    [
+      10,
+      "LICEO FRANCES",
+      7,
+      3,
+      2,
+      1,
+      0,
+      57,
+      67,
+      -10
+    ],
+    [
+      11,
+      "SAUCES MORALEJA",
+      7,
+      3,
+      2,
+      1,
+      0,
+      30,
+      43,
+      -13
+    ],
+    [
+      12,
+      "EL VALLE SANCHINARRO",
+      7,
+      3,
+      2,
+      1,
+      0,
+      52,
+      65,
+      -13
+    ],
+    [
+      13,
+      "CORAZONISTAS",
+      5,
+      3,
+      1,
+      2,
+      0,
+      79,
+      60,
+      19
+    ],
+    [
+      14,
+      "TRINITY",
+      5,
+      3,
+      1,
+      2,
+      0,
+      37,
+      24,
+      13
+    ],
+    [
+      15,
+      "BRITISH COUNCIL",
+      5,
+      3,
+      1,
+      2,
+      0,
+      50,
+      54,
+      -4
+    ],
+    [
+      16,
+      "CABRINI",
+      5,
+      3,
+      1,
+      2,
+      0,
+      42,
+      57,
+      -15
+    ],
+    [
+      17,
+      "NILE",
+      5,
+      3,
+      1,
+      2,
+      0,
+      31,
+      56,
+      -25
+    ],
+    [
+      18,
+      "NEWMAN",
+      5,
+      3,
+      1,
+      2,
+      0,
+      23,
+      50,
+      -27
+    ],
+    [
+      19,
+      "MIRASUR SCHOOL",
+      3,
+      3,
+      0,
+      3,
+      0,
+      35,
+      67,
+      -32
+    ],
+    [
+      20,
+      "JOYFE",
+      3,
+      3,
+      0,
+      3,
+      0,
+      24,
+      62,
+      -38
+    ],
+    [
+      21,
+      "STA Mª DEL PILAR BLANCO",
+      3,
+      3,
+      0,
+      3,
+      0,
+      30,
+      81,
+      -51
+    ],
+    [
+      22,
+      "STA Mª DEL PILAR NARANJA",
+      3,
+      3,
+      0,
+      3,
+      0,
+      9,
+      72,
+      -63
+    ],
+    [
+      23,
+      "KINGS COLLEGE",
+      3,
+      3,
+      0,
+      3,
+      0,
+      12,
+      105,
+      -93
+    ],
+    [
+      24,
+      "LOS NARANJOS",
+      3,
+      3,
+      0,
+      3,
+      0,
+      12,
+      119,
+      -107
+    ]
+  ],
+  "rounds": [
+    {
+      "name": "Octavos de final",
+      "matches": [
+        {
+          "home": "PATROCINIO",
+          "away": "BRITISH",
+          "homeScore": 34,
+          "awayScore": 6,
+          "time": "17:00",
+          "court": null,
+          "number": 1
+        },
+        {
+          "home": "ESTUDIO B",
+          "away": "ESTUDIO AMA",
+          "homeScore": 32,
+          "awayScore": 10,
+          "time": "17:00",
+          "court": null,
+          "number": 2
+        },
+        {
+          "home": "VERITAS",
+          "away": "EL VALLE SAN.",
+          "homeScore": 34,
+          "awayScore": 12,
+          "time": "17:00",
+          "court": null,
+          "number": 3
+        },
+        {
+          "home": "S. AGUSTINA",
+          "away": "S.AGUSTINB",
+          "homeScore": 28,
+          "awayScore": 17,
+          "time": "17:00",
+          "court": null,
+          "number": 4
+        },
+        {
+          "home": "SAUCES",
+          "away": "ESTUDIO AZUL",
+          "homeScore": 8,
+          "awayScore": 19,
+          "time": "17:00",
+          "court": null,
+          "number": 5
+        },
+        {
+          "home": "AMOROS",
+          "away": "CORAZONISTAS",
+          "homeScore": 19,
+          "awayScore": 25,
+          "time": "17:00",
+          "court": null,
+          "number": 6
+        },
+        {
+          "home": "LICEO",
+          "away": "CABRINI",
+          "homeScore": 22,
+          "awayScore": 16,
+          "time": "18:00",
+          "court": null,
+          "number": 7
+        },
+        {
+          "home": "COLEGIO MAD",
+          "away": "TRINITY",
+          "homeScore": 13,
+          "awayScore": 16,
+          "time": "18:00",
+          "court": null,
+          "number": 8
+        }
+      ]
+    },
+    {
+      "name": "Cuartos de final",
+      "matches": [
+        {
+          "home": "LICEO",
+          "away": "PATROCINIO",
+          "homeScore": 10,
+          "awayScore": 36,
+          "time": "18:00",
+          "court": null,
+          "number": 9
+        },
+        {
+          "home": "TRINITY",
+          "away": "S. AGUSTIN A",
+          "homeScore": 10,
+          "awayScore": 33,
+          "time": "18:00",
+          "court": null,
+          "number": 10
+        },
+        {
+          "home": "ESTUDIOB",
+          "away": "ESTUDIO A",
+          "homeScore": 17,
+          "awayScore": 19,
+          "time": "18:00",
+          "court": null,
+          "number": 11
+        },
+        {
+          "home": "VERITAS",
+          "away": "CORAZONISTAS",
+          "homeScore": 22,
+          "awayScore": 21,
+          "time": "18:00",
+          "court": null,
+          "number": 12
+        }
+      ]
+    },
+    {
+      "name": "Semifinales",
+      "matches": [
+        {
+          "home": "ESTUDIO AZUL",
+          "away": "VERITAS",
+          "homeScore": 12,
+          "awayScore": 38,
+          "time": "19:00",
+          "court": null,
+          "number": 13
+        },
+        {
+          "home": "S. AGUSTIN A",
+          "away": "PATROCINIO",
+          "homeScore": 15,
+          "awayScore": 33,
+          "time": "19:00",
+          "court": null,
+          "number": 14
+        }
+      ]
+    },
+    {
+      "name": "Final",
+      "matches": [
+        {
+          "home": "PATROCINIO",
+          "away": "VERITAS",
+          "homeScore": 36,
+          "awayScore": 27,
+          "time": "20:00",
+          "court": null,
+          "number": null
+        }
+      ]
+    }
+  ],
+  "qualification": "Se clasifican, los 2 primeros de cada grupo y los 4 mejores 3º\ncriteria: partido ganados, diferencia entre puntos recibidos y anotados y numero de puntos anotados. si se diera el caso de que se clasifiquen 2 equipos del mismo colegio para la fase final, jugarian entre ellos en 1/8 feina, cambiando su posicion los equipos de menor posicion en la clasificacion.",
+  "rules": [
+    "2 TIEMPOS DE 8 MIN TIEMPO CORRIDO EXCEPTO ULT 1MIN DE CADA TIEMPO",
+    "1 TIEMPO MUERTO POR EQUIPO Y PERIODO",
+    "DEFENSA ZONALES NO PERMITIDAS",
+    "LOS CAMBIOS SON LIBRES",
+    "DESCANSO ENTRE PERIODOS ES DE 3 MINUTOS",
+    "EN CASO DE EMPATE ES MUERTE SUBITA PRIMERO QUE ENCESTE, EXCEPTO FASE DE GRUPO VALE EMPATE",
+    "SE LLEGA AL BONUS A PARTIR DE LA 4ª FALTA",
+    "FALTA CON TIROS LIBRES, SI SE ANOTA EL PRIMERO NO SE TIRA SEGUNDO Y VALE DOS PUNTOS, SI NO SE \n   ANOTA SE TIRA SEGUNDO VALE UN PUNTO. EN CASO DE FALTA SOBRE TRIPLE LO MISMO, 1º TIRO VALE TRES, \n   SI SE FALLA EL 2º VALE 2 Y SI SE FALLA SE TIRA 3º VALE 1 PUNTO, EN CASO DE ANOTACION NO SE TIRAN \n   LOS TIROS RESTANTES. NO APLICA AL ULTIMO MINUTO DEL PARTIDO."
+  ],
+  "champion": "PATROCINIO",
+  "players": [],
+  "activities": [
+    {
+      "name": "Clinic para padres y jugadores",
+      "times": [
+        "1º turno 15:00-16:00",
+        "2º turno 16:00-17:00"
+      ]
+    },
+    {
+      "name": "Two ball para jugadores",
+      "times": [
+        "1ºturno 13:00-14:00",
+        "2º turno 14:00-15:00"
+      ]
+    }
+  ],
+  "notes": [
+    "Los equipos de las eliminatorias conservan las abreviaturas del Excel. No se indican pistas en esta fase.",
+    "La clasificación general reproduce el orden y las cifras del Excel, sin recalcularlas."
+  ],
+  "amoros": {
+    "group": "D",
+    "groupPosition": 1,
+    "played": 4,
+    "wins": 3,
+    "draws": 0,
+    "losses": 1,
+    "forPoints": 85,
+    "againstPoints": 57,
+    "stage": "Octavos de final",
+    "matches": [
+      {
+        "home": "JOYFE",
+        "away": "AMOROS",
+        "homeScore": 10,
+        "awayScore": 23,
+        "time": "09:00",
+        "court": 4,
+        "number": null,
+        "phase": "Grupo D"
+      },
+      {
+        "home": "AMOROS",
+        "away": "ESTUDIO AZUL",
+        "homeScore": 24,
+        "awayScore": 14,
+        "time": "12:00",
+        "court": 1,
+        "number": null,
+        "phase": "Grupo D"
+      },
+      {
+        "home": "AMOROS",
+        "away": "NEWMAN",
+        "homeScore": 19,
+        "awayScore": 8,
+        "time": "16:00",
+        "court": 4,
+        "number": null,
+        "phase": "Grupo D"
+      },
+      {
+        "home": "AMOROS",
+        "away": "CORAZONISTAS",
+        "homeScore": 19,
+        "awayScore": 25,
+        "time": "17:00",
+        "court": null,
+        "number": 6,
+        "phase": "Octavos de final"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1757 @@
+{
+  "year": 2026,
+  "date": "2026-05-15",
+  "venue": "San Agustín · Madrid",
+  "category": "Alevines",
+  "groups": [
+    {
+      "name": "A",
+      "teams": [
+        "SAN AGUSTIN B",
+        "MONTESSORI CONDE ORGAZ",
+        "MIRASUR SCHOOL",
+        "ESCOLAPIOS POZUELO"
+      ],
+      "standings": [
+        [
+          1,
+          "MONTESSORI CONDE ORGAZ",
+          6
+        ],
+        [
+          2,
+          "SAN AGUSTIN B",
+          4
+        ],
+        [
+          3,
+          "ESCOLAPIOS POZUELO",
+          2
+        ],
+        [
+          4,
+          "MIRASUR SCHOOL",
+          0
+        ]
+      ],
+      "matches": [
+        {
+          "home": "SAN AGUSTIN B",
+          "away": "MONTESSORI CONDE ORGAZ",
+          "homeScore": 9,
+          "awayScore": 20,
+          "time": "09:00",
+          "court": 1,
+          "number": null
+        },
+        {
+          "home": "MIRASUR SCHOOL",
+          "away": "ESCOLAPIOS POZUELO",
+          "homeScore": 2,
+          "awayScore": 27,
+          "time": "10:00",
+          "court": 1,
+          "number": null
+        },
+        {
+          "home": "SAN AGUSTIN B",
+          "away": "MIRASUR SCHOOL",
+          "homeScore": 29,
+          "awayScore": 10,
+          "time": "11:00",
+          "court": 1,
+          "number": null
+        },
+        {
+          "home": "MONTESSORI CONDE ORGAZ",
+          "away": "ESCOLAPIOS POZUELO",
+          "homeScore": 22,
+          "awayScore": 17,
+          "time": "12:00",
+          "court": 1,
+          "number": null
+        },
+        {
+          "home": "SAN AGUSTIN B",
+          "away": "ESCOLAPIOS POZUELO",
+          "homeScore": 15,
+          "awayScore": 7,
+          "time": "15:00",
+          "court": 1,
+          "number": null
+        },
+        {
+          "home": "MONTESSORI CONDE ORGAZ",
+          "away": "MIRASUR SCHOOL",
+          "homeScore": 26,
+          "awayScore": 1,
+          "time": "16:00",
+          "court": 1,
+          "number": null
+        }
+      ]
+    },
+    {
+      "name": "B",
+      "teams": [
+        "ESTUDIO A",
+        "AGUSTINIANO",
+        "NEWMAN",
+        "AMOROS"
+      ],
+      "standings": [
+        [
+          1,
+          "ESTUDIO A",
+          6
+        ],
+        [
+          2,
+          "AGUSTINIANO",
+          4
+        ],
+        [
+          3,
+          "NEWMAN",
+          2
+        ],
+        [
+          4,
+          "AMOROS",
+          0
+        ]
+      ],
+      "matches": [
+        {
+          "home": "ESTUDIO A",
+          "away": "AGUSTINIANO",
+          "homeScore": 28,
+          "awayScore": 20,
+          "time": "09:00",
+          "court": 2,
+          "number": null
+        },
+        {
+          "home": "NEWMAN",
+          "away": "AMOROS",
+          "homeScore": 23,
+          "awayScore": 16,
+          "time": "10:00",
+          "court": 2,
+          "number": null
+        },
+        {
+          "home": "ESTUDIO A",
+          "away": "NEWMAN",
+          "homeScore": 41,
+          "awayScore": 16,
+          "time": "11:00",
+          "court": 2,
+          "number": null
+        },
+        {
+          "home": "AGUSTINIANO",
+          "away": "AMOROS",
+          "homeScore": 32,
+          "awayScore": 11,
+          "time": "12:00",
+          "court": 2,
+          "number": null
+        },
+        {
+          "home": "ESTUDIO A",
+          "away": "AMOROS",
+          "homeScore": 27,
+          "awayScore": 2,
+          "time": "15:00",
+          "court": 2,
+          "number": null
+        },
+        {
+          "home": "AGUSTINIANO",
+          "away": "NEWMAN",
+          "homeScore": 27,
+          "awayScore": 19,
+          "time": "16:00",
+          "court": 2,
+          "number": null
+        }
+      ]
+    },
+    {
+      "name": "C",
+      "teams": [
+        "PATROCINIO SAN JOSE",
+        "EL VALLE SANCHINARRO",
+        "TRINITY COLLEGE A",
+        "SANTA Mª LA BLANCA"
+      ],
+      "standings": [
+        [
+          1,
+          "PATROCINIO SAN JOSE",
+          6
+        ],
+        [
+          2,
+          "EL VALLE SANCHINARRO",
+          4
+        ],
+        [
+          3,
+          "TRINITY COLLEGE A",
+          2
+        ],
+        [
+          4,
+          "SANTA Mª LA BLANCA",
+          0
+        ]
+      ],
+      "matches": [
+        {
+          "home": "PATROCINIO SAN JOSE",
+          "away": "EL VALLE SANCHINARRO",
+          "homeScore": 21,
+          "awayScore": 17,
+          "time": "09:00",
+          "court": 3,
+          "number": null
+        },
+        {
+          "home": "TRINITY COLLEGE A",
+          "away": "SANTA Mª LA BLANCA",
+          "homeScore": 10,
+          "awayScore": 0,
+          "time": "10:00",
+          "court": 3,
+          "number": null
+        },
+        {
+          "home": "PATROCINIO SAN JOSE",
+          "away": "TRINITY COLLEGE A",
+          "homeScore": 20,
+          "awayScore": 15,
+          "time": "11:00",
+          "court": 3,
+          "number": null
+        },
+        {
+          "home": "EL VALLE SANCHINARRO",
+          "away": "SANTA Mª LA BLANCA",
+          "homeScore": 10,
+          "awayScore": 0,
+          "time": "12:00",
+          "court": 3,
+          "number": null
+        },
+        {
+          "home": "PATROCINIO SAN JOSE",
+          "away": "SANTA Mª LA BLANCA",
+          "homeScore": 10,
+          "awayScore": 0,
+          "time": "15:00",
+          "court": 3,
+          "number": null
+        },
+        {
+          "home": "EL VALLE SANCHINARRO",
+          "away": "TRINITY COLLEGE A",
+          "homeScore": 18,
+          "awayScore": 12,
+          "time": "16:00",
+          "court": 3,
+          "number": null
+        }
+      ]
+    },
+    {
+      "name": "D",
+      "teams": [
+        "VERITAS",
+        "PILARISTAS",
+        "LAS ROSAS",
+        "HERMANOS TORA"
+      ],
+      "standings": [
+        [
+          1,
+          "HERMANOS TORA",
+          6
+        ],
+        [
+          2,
+          "VERITAS",
+          4
+        ],
+        [
+          3,
+          "PILARISTAS",
+          2
+        ],
+        [
+          4,
+          "LAS ROSAS",
+          0
+        ]
+      ],
+      "matches": [
+        {
+          "home": "VERITAS",
+          "away": "PILARISTAS",
+          "homeScore": 12,
+          "awayScore": 5,
+          "time": "09:00",
+          "court": 4,
+          "number": null
+        },
+        {
+          "home": "LAS ROSAS",
+          "away": "HERMANOS TORA",
+          "homeScore": 2,
+          "awayScore": 26,
+          "time": "10:00",
+          "court": 4,
+          "number": null
+        },
+        {
+          "home": "VERITAS",
+          "away": "LAS ROSAS",
+          "homeScore": 24,
+          "awayScore": 11,
+          "time": "11:00",
+          "court": 4,
+          "number": null
+        },
+        {
+          "home": "PILARISTAS",
+          "away": "HERMANOS TORA",
+          "homeScore": 7,
+          "awayScore": 14,
+          "time": "12:00",
+          "court": 4,
+          "number": null
+        },
+        {
+          "home": "VERITAS",
+          "away": "HERMANOS TORA",
+          "homeScore": 12,
+          "awayScore": 19,
+          "time": "15:00",
+          "court": 4,
+          "number": null
+        },
+        {
+          "home": "PILARISTAS",
+          "away": "LAS ROSAS",
+          "homeScore": 26,
+          "awayScore": 7,
+          "time": "16:00",
+          "court": 4,
+          "number": null
+        }
+      ]
+    },
+    {
+      "name": "E",
+      "teams": [
+        "LICEO FRANCES",
+        "ESTU. INT SCHOOL A",
+        "VIRGEN DE ATOCHA",
+        "ARTICA"
+      ],
+      "standings": [
+        [
+          1,
+          "VIRGEN DE ATOCHA",
+          6
+        ],
+        [
+          2,
+          "LICEO FRANCES",
+          4
+        ],
+        [
+          3,
+          "ESTU. INT SCHOOL A",
+          2
+        ],
+        [
+          4,
+          "ARTICA",
+          0
+        ]
+      ],
+      "matches": [
+        {
+          "home": "LICEO FRANCES",
+          "away": "ESTU. INT SCHOOL A",
+          "homeScore": 12,
+          "awayScore": 10,
+          "time": "09:00",
+          "court": 5,
+          "number": null
+        },
+        {
+          "home": "VIRGEN DE ATOCHA",
+          "away": "ARTICA",
+          "homeScore": 25,
+          "awayScore": 0,
+          "time": "10:00",
+          "court": 5,
+          "number": null
+        },
+        {
+          "home": "LICEO FRANCES",
+          "away": "VIRGEN DE ATOCHA",
+          "homeScore": 1,
+          "awayScore": 26,
+          "time": "11:00",
+          "court": 5,
+          "number": null
+        },
+        {
+          "home": "ESTU. INT SCHOOL A",
+          "away": "ARTICA",
+          "homeScore": 19,
+          "awayScore": 10,
+          "time": "12:00",
+          "court": 5,
+          "number": null
+        },
+        {
+          "home": "LICEO FRANCES",
+          "away": "ARTICA",
+          "homeScore": 24,
+          "awayScore": 8,
+          "time": "15:00",
+          "court": 5,
+          "number": null
+        },
+        {
+          "home": "ESTU. INT SCHOOL A",
+          "away": "VIRGEN DE ATOCHA",
+          "homeScore": 17,
+          "awayScore": 19,
+          "time": "16:00",
+          "court": 5,
+          "number": null
+        }
+      ]
+    },
+    {
+      "name": "F",
+      "teams": [
+        "CABRINI",
+        "MARAVILLAS",
+        "GREENWICH SCHOOL",
+        "ESTUBIO B"
+      ],
+      "standings": [
+        [
+          1,
+          "MARAVILLAS",
+          4
+        ],
+        [
+          2,
+          "GREENWICH SCHOOL",
+          4
+        ],
+        [
+          3,
+          "CABRINI",
+          2
+        ],
+        [
+          4,
+          "ESTUBIO B",
+          0
+        ]
+      ],
+      "matches": [
+        {
+          "home": "CABRINI",
+          "away": "MARAVILLAS",
+          "homeScore": 12,
+          "awayScore": 35,
+          "time": "09:00",
+          "court": 6,
+          "number": null
+        },
+        {
+          "home": "GREENWICH SCHOOL",
+          "away": "ESTUBIO B",
+          "homeScore": 26,
+          "awayScore": 18,
+          "time": "10:00",
+          "court": 6,
+          "number": null
+        },
+        {
+          "home": "CABRINI",
+          "away": "GREENWICH SCHOOL",
+          "homeScore": 12,
+          "awayScore": 21,
+          "time": "11:00",
+          "court": 6,
+          "number": null
+        },
+        {
+          "home": "MARAVILLAS",
+          "away": "ESTUBIO B",
+          "homeScore": 24,
+          "awayScore": 19,
+          "time": "12:00",
+          "court": 6,
+          "number": null
+        },
+        {
+          "home": "CABRINI",
+          "away": "ESTUBIO B",
+          "homeScore": 20,
+          "awayScore": 18,
+          "time": "15:00",
+          "court": 6,
+          "number": null
+        },
+        {
+          "home": "MARAVILLAS",
+          "away": "GREENWICH SCHOOL",
+          "homeScore": null,
+          "awayScore": null,
+          "time": "16:00",
+          "court": 6,
+          "number": null,
+          "status": "No disputado · Equipo no presentado"
+        }
+      ]
+    },
+    {
+      "name": "G",
+      "teams": [
+        "BUEN CONSEJO",
+        "RECUERDO",
+        "BRITISH COUNCIL",
+        "SAN AGUSTIN A"
+      ],
+      "standings": [
+        [
+          1,
+          "BUEN CONSEJO",
+          6
+        ],
+        [
+          2,
+          "SAN AGUSTIN A",
+          4
+        ],
+        [
+          3,
+          "BRITISH COUNCIL",
+          2
+        ],
+        [
+          4,
+          "RECUERDO",
+          0
+        ]
+      ],
+      "matches": [
+        {
+          "home": "BUEN CONSEJO",
+          "away": "RECUERDO",
+          "homeScore": 29,
+          "awayScore": 8,
+          "time": "09:00",
+          "court": 7,
+          "number": null
+        },
+        {
+          "home": "BRITISH COUNCIL",
+          "away": "SAN AGUSTIN A",
+          "homeScore": 11,
+          "awayScore": 15,
+          "time": "10:00",
+          "court": 7,
+          "number": null
+        },
+        {
+          "home": "BUEN CONSEJO",
+          "away": "BRITISH COUNCIL",
+          "homeScore": 12,
+          "awayScore": 4,
+          "time": "11:00",
+          "court": 7,
+          "number": null
+        },
+        {
+          "home": "RECUERDO",
+          "away": "SAN AGUSTIN A",
+          "homeScore": 16,
+          "awayScore": 18,
+          "time": "12:00",
+          "court": 7,
+          "number": null
+        },
+        {
+          "home": "BUEN CONSEJO",
+          "away": "SAN AGUSTIN A",
+          "homeScore": 24,
+          "awayScore": 20,
+          "time": "15:00",
+          "court": 7,
+          "number": null
+        },
+        {
+          "home": "RECUERDO",
+          "away": "BRITISH COUNCIL",
+          "homeScore": 9,
+          "awayScore": 36,
+          "time": "16:00",
+          "court": 7,
+          "number": null
+        }
+      ]
+    },
+    {
+      "name": "H",
+      "teams": [
+        "RAMIRO DE MAEZTU",
+        "IRLANDESAS",
+        "VIRGEN DE MIRASIERRA",
+        "ESTU. INT SCHOOL B"
+      ],
+      "standings": [
+        [
+          1,
+          "RAMIRO DE MAEZTU",
+          6
+        ],
+        [
+          2,
+          "VIRGEN DE MIRASIERRA",
+          4
+        ],
+        [
+          3,
+          "ESTU. INT SCHOOL B",
+          1
+        ],
+        [
+          4,
+          "IRLANDESAS",
+          1
+        ]
+      ],
+      "matches": [
+        {
+          "home": "RAMIRO DE MAEZTU",
+          "away": "IRLANDESAS",
+          "homeScore": 10,
+          "awayScore": 0,
+          "time": "09:00",
+          "court": 8,
+          "number": null
+        },
+        {
+          "home": "VIRGEN DE MIRASIERRA",
+          "away": "ESTU. INT SCHOOL B",
+          "homeScore": 10,
+          "awayScore": 0,
+          "time": "10:00",
+          "court": 8,
+          "number": null
+        },
+        {
+          "home": "RAMIRO DE MAEZTU",
+          "away": "VIRGEN DE MIRASIERRA",
+          "homeScore": 26,
+          "awayScore": 18,
+          "time": "11:00",
+          "court": 8,
+          "number": null
+        },
+        {
+          "home": "IRLANDESAS",
+          "away": "ESTU. INT SCHOOL B",
+          "homeScore": 0,
+          "awayScore": 0,
+          "time": "12:00",
+          "court": 8,
+          "number": null
+        },
+        {
+          "home": "RAMIRO DE MAEZTU",
+          "away": "ESTU. INT SCHOOL B",
+          "homeScore": 10,
+          "awayScore": 0,
+          "time": "15:00",
+          "court": 8,
+          "number": null
+        },
+        {
+          "home": "IRLANDESAS",
+          "away": "VIRGEN DE MIRASIERRA",
+          "homeScore": 0,
+          "awayScore": 10,
+          "time": "16:00",
+          "court": 8,
+          "number": null
+        }
+      ]
+    },
+    {
+      "name": "I",
+      "teams": [
+        "MENESIANO",
+        "AGORA MAD. INT. SCHOOL",
+        "AQUILA",
+        "TRINITY COLLEGE B"
+      ],
+      "standings": [
+        [
+          1,
+          "AQUILA",
+          6
+        ],
+        [
+          2,
+          "AGORA MAD. INT. SCHOOL",
+          4
+        ],
+        [
+          3,
+          "MENESIANO",
+          2
+        ],
+        [
+          4,
+          "TRINITY COLLEGE B",
+          0
+        ]
+      ],
+      "matches": [
+        {
+          "home": "MENESIANO",
+          "away": "AGORA MAD. INT. SCHOOL",
+          "homeScore": 15,
+          "awayScore": 16,
+          "time": "09:00",
+          "court": 9,
+          "number": null
+        },
+        {
+          "home": "AQUILA",
+          "away": "TRINITY COLLEGE B",
+          "homeScore": 29,
+          "awayScore": 4,
+          "time": "10:00",
+          "court": 9,
+          "number": null
+        },
+        {
+          "home": "MENESIANO",
+          "away": "AQUILA",
+          "homeScore": 16,
+          "awayScore": 27,
+          "time": "11:00",
+          "court": 9,
+          "number": null
+        },
+        {
+          "home": "AGORA MAD. INT. SCHOOL",
+          "away": "TRINITY COLLEGE B",
+          "homeScore": 24,
+          "awayScore": 16,
+          "time": "12:00",
+          "court": 9,
+          "number": null
+        },
+        {
+          "home": "MENESIANO",
+          "away": "TRINITY COLLEGE B",
+          "homeScore": 28,
+          "awayScore": 8,
+          "time": "15:00",
+          "court": 9,
+          "number": null
+        },
+        {
+          "home": "AGORA MAD. INT. SCHOOL",
+          "away": "AQUILA",
+          "homeScore": 14,
+          "awayScore": 21,
+          "time": "16:00",
+          "court": 9,
+          "number": null
+        }
+      ]
+    },
+    {
+      "name": "J",
+      "teams": [
+        "LOS SAUCES MORALEJA A",
+        "CORAZON INMACULADO",
+        "LOS NARANJOS",
+        "ESTUDIO C"
+      ],
+      "standings": [
+        [
+          1,
+          "ESTUDIO C",
+          6
+        ],
+        [
+          2,
+          "LOS SAUCES MORALEJA A",
+          4
+        ],
+        [
+          3,
+          "LOS NARANJOS",
+          2
+        ],
+        [
+          4,
+          "CORAZON INMACULADO",
+          0
+        ]
+      ],
+      "matches": [
+        {
+          "home": "LOS SAUCES MORALEJA A",
+          "away": "CORAZON INMACULADO",
+          "homeScore": 16,
+          "awayScore": 12,
+          "time": "09:00",
+          "court": 10,
+          "number": null
+        },
+        {
+          "home": "LOS NARANJOS",
+          "away": "ESTUDIO C",
+          "homeScore": 12,
+          "awayScore": 30,
+          "time": "10:00",
+          "court": 10,
+          "number": null
+        },
+        {
+          "home": "LOS SAUCES MORALEJA A",
+          "away": "LOS NARANJOS",
+          "homeScore": 27,
+          "awayScore": 3,
+          "time": "11:00",
+          "court": 10,
+          "number": null
+        },
+        {
+          "home": "CORAZON INMACULADO",
+          "away": "ESTUDIO C",
+          "homeScore": 4,
+          "awayScore": 22,
+          "time": "12:00",
+          "court": 10,
+          "number": null
+        },
+        {
+          "home": "LOS SAUCES MORALEJA A",
+          "away": "ESTUDIO C",
+          "homeScore": 15,
+          "awayScore": 28,
+          "time": "15:00",
+          "court": 10,
+          "number": null
+        },
+        {
+          "home": "CORAZON INMACULADO",
+          "away": "LOS NARANJOS",
+          "homeScore": 14,
+          "awayScore": 15,
+          "time": "16:00",
+          "court": 10,
+          "number": null
+        }
+      ]
+    },
+    {
+      "name": "K",
+      "teams": [
+        "SAN IGNACIO DE LOYOLA",
+        "MIRABAL",
+        "ABACO",
+        "LOS SAUCES MORALEJA B"
+      ],
+      "standings": [
+        [
+          1,
+          "MIRABAL",
+          6
+        ],
+        [
+          2,
+          "SAN IGNACIO DE LOYOLA",
+          4
+        ],
+        [
+          3,
+          "ABACO",
+          2
+        ],
+        [
+          4,
+          "LOS SAUCES MORALEJA B",
+          0
+        ]
+      ],
+      "matches": [
+        {
+          "home": "SAN IGNACIO DE LOYOLA",
+          "away": "MIRABAL",
+          "homeScore": 15,
+          "awayScore": 16,
+          "time": "09:00",
+          "court": 11,
+          "number": null
+        },
+        {
+          "home": "ABACO",
+          "away": "LOS SAUCES MORALEJA B",
+          "homeScore": 14,
+          "awayScore": 7,
+          "time": "10:00",
+          "court": 11,
+          "number": null
+        },
+        {
+          "home": "SAN IGNACIO DE LOYOLA",
+          "away": "ABACO",
+          "homeScore": 15,
+          "awayScore": 8,
+          "time": "11:00",
+          "court": 11,
+          "number": null
+        },
+        {
+          "home": "MIRABAL",
+          "away": "LOS SAUCES MORALEJA B",
+          "homeScore": 14,
+          "awayScore": 8,
+          "time": "12:00",
+          "court": 11,
+          "number": null
+        },
+        {
+          "home": "SAN IGNACIO DE LOYOLA",
+          "away": "LOS SAUCES MORALEJA B",
+          "homeScore": 9,
+          "awayScore": 7,
+          "time": "15:00",
+          "court": 11,
+          "number": null
+        },
+        {
+          "home": "MIRABAL",
+          "away": "ABACO",
+          "homeScore": 19,
+          "awayScore": 10,
+          "time": "16:00",
+          "court": 11,
+          "number": null
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    [
+      1,
+      "ESTUDIO A",
+      6,
+      3,
+      3,
+      0,
+      0,
+      96,
+      38,
+      58
+    ],
+    [
+      2,
+      "VIRGEN DE ATOCHA",
+      6,
+      3,
+      3,
+      0,
+      0,
+      70,
+      18,
+      52
+    ],
+    [
+      3,
+      "ESTUDIO C",
+      6,
+      3,
+      3,
+      0,
+      0,
+      80,
+      31,
+      49
+    ],
+    [
+      4,
+      "AQUILA",
+      6,
+      3,
+      3,
+      0,
+      0,
+      77,
+      34,
+      43
+    ],
+    [
+      5,
+      "MONTESSORI CONDE ORGAZ",
+      6,
+      3,
+      3,
+      0,
+      0,
+      68,
+      27,
+      41
+    ],
+    [
+      6,
+      "HERMANOS TORA",
+      6,
+      3,
+      3,
+      0,
+      0,
+      59,
+      21,
+      38
+    ],
+    [
+      7,
+      "BUEN CONSEJO",
+      6,
+      3,
+      3,
+      0,
+      0,
+      65,
+      32,
+      33
+    ],
+    [
+      8,
+      "RAMIRO DE MAEZTU",
+      6,
+      3,
+      3,
+      0,
+      0,
+      46,
+      18,
+      28
+    ],
+    [
+      9,
+      "MARAVILLAS",
+      4,
+      2,
+      3,
+      0,
+      0,
+      59,
+      31,
+      28
+    ],
+    [
+      10,
+      "PATROCINIO SAN JOSE",
+      6,
+      3,
+      3,
+      0,
+      0,
+      51,
+      32,
+      19
+    ],
+    [
+      11,
+      "MIRABAL",
+      6,
+      3,
+      3,
+      0,
+      0,
+      49,
+      33,
+      16
+    ],
+    [
+      12,
+      "AGUSTINIANO",
+      4,
+      3,
+      2,
+      1,
+      0,
+      79,
+      58,
+      21
+    ],
+    [
+      13,
+      "GREENWICH SCHOOL",
+      4,
+      2,
+      3,
+      0,
+      0,
+      47,
+      30,
+      17
+    ],
+    [
+      14,
+      "LOS SAUCES MORALEJA A",
+      4,
+      3,
+      2,
+      1,
+      0,
+      58,
+      43,
+      15
+    ],
+    [
+      15,
+      "VERITAS",
+      4,
+      3,
+      2,
+      1,
+      0,
+      48,
+      35,
+      13
+    ],
+    [
+      16,
+      "SAN AGUSTIN A",
+      4,
+      3,
+      2,
+      1,
+      0,
+      53,
+      51,
+      2
+    ],
+    [
+      17,
+      "SAN AGUSTIN B",
+      4,
+      3,
+      2,
+      1,
+      0,
+      53,
+      37,
+      16
+    ],
+    [
+      18,
+      "VIRGEN DE MIRASIERRA",
+      4,
+      3,
+      2,
+      1,
+      0,
+      38,
+      26,
+      12
+    ],
+    [
+      19,
+      "SAN IGNACIO DE LOYOLA",
+      4,
+      3,
+      2,
+      1,
+      0,
+      39,
+      31,
+      8
+    ],
+    [
+      20,
+      "AGORA MAD. INT. SCHOOL",
+      4,
+      3,
+      2,
+      1,
+      0,
+      54,
+      52,
+      2
+    ],
+    [
+      21,
+      "LICEO FRANCES",
+      4,
+      3,
+      2,
+      1,
+      0,
+      37,
+      44,
+      -7
+    ],
+    [
+      22,
+      "EL VALLE SANCHINARRO",
+      4,
+      3,
+      2,
+      1,
+      0,
+      24,
+      33,
+      -9
+    ],
+    [
+      23,
+      "BRITISH COUNCIL",
+      2,
+      3,
+      1,
+      2,
+      0,
+      51,
+      36,
+      15
+    ],
+    [
+      24,
+      "ESCOLAPIOS POZUELO",
+      2,
+      3,
+      1,
+      2,
+      0,
+      51,
+      39,
+      12
+    ],
+    [
+      25,
+      "MENESIANO",
+      2,
+      3,
+      1,
+      2,
+      0,
+      59,
+      51,
+      8
+    ],
+    [
+      26,
+      "PILARISTAS",
+      2,
+      3,
+      1,
+      2,
+      0,
+      38,
+      33,
+      5
+    ],
+    [
+      27,
+      "ESTU. INT SCHOOL A",
+      2,
+      3,
+      1,
+      2,
+      0,
+      46,
+      41,
+      5
+    ],
+    [
+      28,
+      "TRINITY COLLEGE A",
+      2,
+      3,
+      1,
+      2,
+      0,
+      37,
+      38,
+      -1
+    ],
+    [
+      29,
+      "ABACO",
+      2,
+      3,
+      1,
+      2,
+      0,
+      32,
+      41,
+      -9
+    ],
+    [
+      30,
+      "NEWMAN",
+      2,
+      3,
+      1,
+      2,
+      0,
+      58,
+      84,
+      -26
+    ],
+    [
+      31,
+      "CABRINI",
+      2,
+      3,
+      1,
+      2,
+      0,
+      44,
+      74,
+      -30
+    ],
+    [
+      32,
+      "LOS NARANJOS",
+      2,
+      3,
+      1,
+      2,
+      0,
+      30,
+      71,
+      -41
+    ],
+    [
+      33,
+      "ARTICA",
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      18,
+      -15
+    ],
+    [
+      34,
+      "ESTUBIO B",
+      0,
+      3,
+      0,
+      3,
+      0,
+      55,
+      70,
+      -15
+    ],
+    [
+      35,
+      "LOS SAUCES MORALEJA B",
+      0,
+      3,
+      0,
+      3,
+      0,
+      22,
+      37,
+      -15
+    ],
+    [
+      36,
+      "CORAZON INMACULADO",
+      0,
+      3,
+      0,
+      3,
+      0,
+      30,
+      53,
+      -23
+    ],
+    [
+      37,
+      "RECUERDO",
+      0,
+      3,
+      0,
+      3,
+      0,
+      33,
+      83,
+      -50
+    ],
+    [
+      38,
+      "AMOROS",
+      0,
+      3,
+      0,
+      3,
+      0,
+      29,
+      82,
+      -53
+    ],
+    [
+      39,
+      "TRINITY COLLEGE B",
+      0,
+      3,
+      0,
+      3,
+      0,
+      28,
+      81,
+      -53
+    ],
+    [
+      40,
+      "LAS ROSAS",
+      0,
+      3,
+      0,
+      3,
+      0,
+      20,
+      76,
+      -56
+    ],
+    [
+      41,
+      "MIRASUR SCHOOL",
+      0,
+      3,
+      0,
+      3,
+      0,
+      13,
+      82,
+      -69
+    ],
+    [
+      42,
+      "ESTU. INT SCHOOL B*",
+      1,
+      3,
+      0,
+      2,
+      1,
+      0,
+      20,
+      -20
+    ],
+    [
+      43,
+      "IRLANDESAS*",
+      1,
+      3,
+      0,
+      2,
+      1,
+      0,
+      20,
+      -20
+    ],
+    [
+      44,
+      "SANTA Mª LA BLANCA*",
+      0,
+      3,
+      0,
+      3,
+      0,
+      0,
+      30,
+      -30
+    ]
+  ],
+  "rounds": [
+    {
+      "name": "Octavos de final",
+      "matches": [
+        {
+          "home": "ESTUDIO A",
+          "away": "ESTUDIO C",
+          "homeScore": 31,
+          "awayScore": 6,
+          "time": "17:00",
+          "court": 1,
+          "number": 1
+        },
+        {
+          "home": "PATROCINIO SAN JOSE",
+          "away": "GREENWICH SCHOOL",
+          "homeScore": 34,
+          "awayScore": 14,
+          "time": "17:00",
+          "court": 2,
+          "number": 2
+        },
+        {
+          "home": "AQUILA",
+          "away": "RAMIRO DE MAEZTU",
+          "homeScore": 25,
+          "awayScore": 14,
+          "time": "17:00",
+          "court": 3,
+          "number": 3
+        },
+        {
+          "home": "LOS SAUCES MORALEJA A",
+          "away": "BUEN CONSEJO",
+          "homeScore": 23,
+          "awayScore": 18,
+          "time": "17:00",
+          "court": 4,
+          "number": 4
+        },
+        {
+          "home": "MONTESSORI CONDE ORGAZ",
+          "away": "VERITAS",
+          "homeScore": 27,
+          "awayScore": 23,
+          "time": "17:00",
+          "court": 5,
+          "number": 5
+        },
+        {
+          "home": "VIRGEN DE ATOCHA",
+          "away": "AGUSTINIANO",
+          "homeScore": 17,
+          "awayScore": 14,
+          "time": "17:00",
+          "court": 6,
+          "number": 6
+        },
+        {
+          "home": "SAN AGUSTIN A",
+          "away": "HERMANOS TORA",
+          "homeScore": 15,
+          "awayScore": 12,
+          "time": "17:00",
+          "court": 7,
+          "number": 7
+        },
+        {
+          "home": "MIRABAL",
+          "away": "MARAVILLAS",
+          "homeScore": 20,
+          "awayScore": 17,
+          "time": "17:00",
+          "court": 8,
+          "number": 8
+        }
+      ]
+    },
+    {
+      "name": "Cuartos de final",
+      "matches": [
+        {
+          "home": "SAN AGUSTIN A",
+          "away": "VIRGEN DE ATOCHA",
+          "homeScore": 13,
+          "awayScore": 17,
+          "time": "18:00",
+          "court": 1,
+          "number": 9
+        },
+        {
+          "home": "ESTUDIO A",
+          "away": "LOS SAUCES MORALEJA A",
+          "homeScore": 28,
+          "awayScore": 3,
+          "time": "18:00",
+          "court": 2,
+          "number": 10
+        },
+        {
+          "home": "MONTESSORI CONDE ORGAZ",
+          "away": "AQUILA",
+          "homeScore": 21,
+          "awayScore": 10,
+          "time": "18:00",
+          "court": 3,
+          "number": 11
+        },
+        {
+          "home": "PATROCINIO SAN JOSE",
+          "away": "MIRABAL",
+          "homeScore": 34,
+          "awayScore": 25,
+          "time": "18:00",
+          "court": 4,
+          "number": 12
+        }
+      ]
+    },
+    {
+      "name": "Semifinales",
+      "matches": [
+        {
+          "home": "ESTUDIO A",
+          "away": "PATROCINIO SAN JOSE",
+          "homeScore": 27,
+          "awayScore": 2,
+          "time": "18:30",
+          "court": 1,
+          "number": 13
+        },
+        {
+          "home": "MONTESSORI CONDE ORGAZ",
+          "away": "VIRGEN DE ATOCHA",
+          "homeScore": 26,
+          "awayScore": 23,
+          "time": "18:30",
+          "court": 2,
+          "number": 14
+        }
+      ]
+    },
+    {
+      "name": "Final",
+      "matches": [
+        {
+          "home": "ESTUDIO A",
+          "away": "MONTESSORI CONDE ORGAZ",
+          "homeScore": 21,
+          "awayScore": 15,
+          "time": "19:00",
+          "court": 1,
+          "number": null
+        }
+      ]
+    }
+  ],
+  "qualification": "Se clasificarán para la fase final 16 equipos, los 11 primeros de cada grupo y los 5\nmejores segundos del torneo, teniendo en cuenta y en orden los siguientes criterios:\npartidos ganados, diferencia entre puntos recibidos y anotados y número de puntos\nanotados. Si se diera el caso de que se clasifiquen dos equipos del mismo colegio para la\nfase final, jugarían entre ellos en ⅛ de final, cambiando su posición los equipos más\natrás en el ranking. Se aplicará el mismo criterio si dos equipos del mismo colegio se\nclasifican para ¼ de final.",
+  "rules": [
+    "2 TIEMPOS DE 8 MIN TIEMPO CORRIDO EXCEPTO ULT 1MIN DE CADA TIEMPO",
+    "1 TIEMPO MUERTO POR EQUIPO Y PERIODO",
+    "DEFENSA ZONALES NO PERMITIDAS",
+    "LOS CAMBIOS SON LIBRES",
+    "DESCANSO ENTRE PERIODOS ES DE 3 MINUTOS",
+    "EN CASO DE EMPATE ES MUERTE SUBITA PRIMERO QUE ENCESTE, EXCEPTO FASE DE GRUPO VALE EMPATE",
+    "SE LLEGA AL BONUS A PARTIR DE LA 4ª FALTA",
+    "FALTA CON TIROS LIBRES, SI SE ANOTA EL PRIMERO NO SE TIRA SEGUNDO Y VALE DOS PUNTOS, SI NO SE \n   ANOTA SE TIRA SEGUNDO VALE UN PUNTO. EN CASO DE FALTA SOBRE TRIPLE LO MISMO, 1º TIRO VALE TRES, \n   SI SE FALLA EL 2º VALE 2 Y SI SE FALLA SE TIRA 3º VALE 1 PUNTO, EN CASO DE ANOTACION NO SE TIRAN \n   LOS TIROS RESTANTES. NO APLICA AL ULTIMO MINUTO DEL PARTIDO.",
+    "3 PUNTOS POR PARTIDO GANADO, 2 PUNTOS POR PARTIDO EMPATADO Y 1 PUNTO POR PARTIDO PERDIDO"
+  ],
+  "champion": "ESTUDIO A",
+  "players": [
+    {
+      "jersey": 0,
+      "name": "MATTEO PETER HIATT ALONSO"
+    },
+    {
+      "jersey": 1,
+      "name": "MATEO GARRO GARCIA"
+    },
+    {
+      "jersey": 7,
+      "name": "HUGO FRIAS MARTIN"
+    },
+    {
+      "jersey": 8,
+      "name": "ENZO FERNANDEZ BECERRA"
+    },
+    {
+      "jersey": 11,
+      "name": "PABLO HERNANDEZ BLANCO"
+    },
+    {
+      "jersey": 15,
+      "name": "VICTOR GIL DIAZ"
+    },
+    {
+      "jersey": 20,
+      "name": "HUGO RODRIGUEZ GARCIA"
+    },
+    {
+      "jersey": 23,
+      "name": "MIGUEL ESTEBAN CARRILLO"
+    },
+    {
+      "jersey": 77,
+      "name": "DIEGO GALVAN LOPEZ"
+    },
+    {
+      "jersey": 99,
+      "name": "GUILLERMO PICADO PLASENCIA"
+    }
+  ],
+  "activities": [],
+  "notes": [
+    "El encuentro Maravillas – Greenwich School no se disputó por incomparecencia de un equipo. No se asigna un marcador; no consta qué equipo no se presentó.",
+    "La clasificación general y los puntos de los grupos reproducen el Excel sin recalcularlos. Algunas cifras no coinciden con la normativa de puntuación o con los marcadores registrados.",
+    "No se recogieron estadísticas individuales en esta edición."
+  ],
+  "amoros": {
+    "group": "B",
+    "groupPosition": 4,
+    "played": 3,
+    "wins": 0,
+    "draws": 0,
+    "losses": 3,
+    "forPoints": 29,
+    "againstPoints": 82,
+    "stage": "Grupo B",
+    "matches": [
+      {
+        "home": "NEWMAN",
+        "away": "AMOROS",
+        "homeScore": 23,
+        "awayScore": 16,
+        "time": "10:00",
+        "court": 2,
+        "number": null,
+        "phase": "Grupo B"
+      },
+      {
+        "home": "AGUSTINIANO",
+        "away": "AMOROS",
+        "homeScore": 32,
+        "awayScore": 11,
+        "time": "12:00",
+        "court": 2,
+        "number": null,
+        "phase": "Grupo B"
+      },
+      {
+        "home": "ESTUDIO A",
+        "away": "AMOROS",
+        "homeScore": 27,
+        "awayScore": 2,
+        "time": "15:00",
+        "court": 2,
+        "number": null,
+        "phase": "Grupo B"
+      }
+    ]
+  }
+}
