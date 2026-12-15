@@ -1,0 +1,94 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Histórico Amorós</title><style>
+:root{--bg:#071321;--panel:#0d2034;--panel2:#122a42;--yellow:#22d3ee;--text:#f5fbff;--muted:#a8bdce;--line:#24415a;--green:#9be28b;--red:#ff8c8c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(135deg,#102a45,#071321);border-bottom:1px solid var(--line);padding:26px clamp(16px,4vw,48px) 22px}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:58px;height:58px;border-radius:10px;overflow:hidden;display:grid;place-items:center;background:#fff;flex:0 0 58px}.mark img{width:100%;height:100%;object-fit:contain;display:block}
+h1{font-size:clamp(22px,3vw,34px);line-height:1.1;margin:0;letter-spacing:-.04em}header p{color:var(--muted);margin:9px 0 0}
+main{max-width:1240px;margin:auto;padding:24px clamp(14px,3vw,32px) 50px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.tab{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer}.tab.active{background:var(--yellow);border-color:var(--yellow);color:#111}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px;min-width:0}.stat .label{font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}.stat .value{font-size:clamp(23px,3vw,32px);font-weight:850;letter-spacing:-.04em;margin-top:5px}.stat .sub{font-size:12px;color:var(--muted);margin-top:3px}
+.section-title{font-size:18px;margin:25px 0 12px}.row{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.controls{display:flex;gap:9px;flex-wrap:wrap}.control{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:11px 12px;min-height:42px;max-width:100%}
+input.control{min-width:200px}select.control{min-width:210px}
+table{width:100%;border-collapse:collapse;font-size:14px}th{text-align:left;color:var(--muted);font-weight:650;font-size:12px;text-transform:uppercase;letter-spacing:.04em;padding:11px 10px;border-bottom:1px solid var(--line)}td{padding:12px 10px;border-bottom:1px solid #1b344b}tr:last-child td{border-bottom:0}.table-wrap{overflow-x:auto}
+.namebtn{border:0;background:none;color:var(--text);font:inherit;font-weight:750;text-align:left;cursor:pointer;padding:0}.namebtn:hover{color:var(--yellow)}
+.badge{display:inline-block;background:#10384a;color:var(--yellow);border:1px solid #176078;border-radius:8px;padding:3px 7px;font-size:12px;font-weight:800}
+.barrow{display:grid;grid-template-columns:minmax(110px,190px) 1fr 42px;align-items:center;gap:10px;margin:12px 0}.barname{font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.barbg{height:9px;border-radius:20px;background:#24415a;overflow:hidden}.bar{height:100%;background:var(--yellow);border-radius:20px}.barvalue{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.two-col{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}.hidden{display:none!important}.note{color:var(--muted);font-size:12px;margin-top:18px}.empty{padding:30px;color:var(--muted);text-align:center}
+.playerhead{display:flex;gap:15px;align-items:center}.jersey-img{width:88px;height:116px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;flex:0 0 88px;display:block}.playerhead h2{margin:0;font-size:23px}.playerhead p{color:var(--muted);margin:4px 0}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;text-align:center;padding:18px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two-col{grid-template-columns:1fr}.barrow{grid-template-columns:110px 1fr 35px}}
+@media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.card{padding:13px}.stat .value{font-size:25px}.barrow{grid-template-columns:95px 1fr 30px;gap:7px}.controls{width:100%}.control,select.control,input.control{width:100%;min-width:0}th,td{padding:10px 8px}.playerhead h2{font-size:19px}}
+
+.olympiad-intro{color:var(--muted);margin:0 0 16px}
+.olympiad-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.olympiad-group{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:15px}
+.olympiad-group h3{margin:0 0 10px;color:var(--yellow);font-size:17px}
+.olympiad-team{padding:9px 11px;margin:7px 0;background:#e8efff;color:#14243b;border-radius:9px;font-weight:800}
+.olympiad-image{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);background:#fff}
+.olympiad-venues{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.olympiad-venue h3{margin:0 0 6px}
+.olympiad-venue p{margin:5px 0;color:var(--muted)}
+.olympiad-venue a,.olympiad-link{color:var(--yellow);font-weight:750}
+.rule-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rule{background:var(--panel2);border-radius:10px;padding:12px}
+.rule b{display:block;color:var(--yellow);margin-bottom:4px}
+@media(max-width:760px){.olympiad-groups,.olympiad-venues{grid-template-columns:1fr}.rule-grid{grid-template-columns:1fr}}
+
+.our-team td{font-weight:800;color:var(--yellow)}
+.olympiad-nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}.olympiad-nav a{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;color:var(--yellow)}.olympiad-nav a:hover,.olympiad-nav a:focus-visible{background:var(--yellow);color:var(--bg)}
+
+.roster-banner{margin:0 0 18px;border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden;padding:12px 0}.roster-banner h3{margin:0 14px 12px;color:var(--yellow);font-size:14px;letter-spacing:1px}.roster-window{overflow:hidden}.roster-track{display:flex;width:max-content;animation:roster-scroll 24s linear infinite;animation-play-state:running}.roster-group{display:flex;align-items:center;gap:24px;padding-right:24px;flex-shrink:0}.roster-player{display:flex;align-items:center;gap:9px;white-space:nowrap;font-weight:800}.roster-number{display:grid;place-items:center;min-width:42px;height:42px;padding:0 8px;border-radius:9px;background:var(--yellow);color:var(--bg);font-size:23px;font-weight:900}@keyframes roster-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.pc-bracket{display:grid;grid-template-columns:repeat(4,minmax(170px,1fr));gap:12px;min-width:720px}.pc-round{display:flex;flex-direction:column;justify-content:space-around;gap:8px}.pc-match{background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:10px}.pc-match small{color:var(--yellow)}.pc-nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.pc-nav a{color:var(--yellow)}.pc-own{color:var(--yellow);font-weight:bold}
+#summaryCards{margin-bottom:20px}
+.recent{padding:11px 0;border-bottom:1px solid var(--line)}.recent:last-child{border-bottom:0}.recent .note{margin:4px 0 0}.historico-number{display:grid;place-items:center;min-width:70px;height:76px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;color:var(--yellow);font-size:30px;font-weight:850}#detail .stat{background:var(--panel2)}.barvalue{white-space:nowrap}td{font-variant-numeric:tabular-nums}#detail .table-wrap{padding:0;border:0;background:transparent}@media(max-width:480px){.barrow{grid-template-columns:95px minmax(0,1fr) 40px}}
+</style><header><div class="brand"><div class="mark"><img src="logo-amoros.jpg"></div><div><h1 id="heading">Histórico</h1><p id="sub"></p></div></div></header><main><a href="index.html" style="color:var(--yellow)">← Volver a temporada actual</a><div class="tabs" style="margin-top:20px" id="tabs"></div><div id="content">Cargando…</div></main><script>
+'use strict';
+const $=id=>document.getElementById(id);
+const esc=x=>String(x??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=x=>x==null||x===''||String(x).trim()===''?null:Number.isFinite(Number(x))?Number(x):null;
+const fmt=x=>typeof x==='number'?x.toLocaleString('es-ES',{maximumFractionDigits:2}):x;
+const sum=(g,k)=>{const vals=g.map(x=>num(x[k])).filter(x=>x!==null);return vals.length?vals.reduce((a,b)=>a+b,0):null};
+const pct=(a,b)=>a!=null&&b>0?fmt(a/b*100)+'%':null;
+const table=(h,rows)=>'<div class="card table-wrap"><table><thead><tr>'+h.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr'+(r.some(x=>typeof x==='string'&&x.includes('MARIANISTAS AMOROS'))?' class="our-team"':'')+'>'+r.map(x=>'<td>'+esc(fmt(x))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const stat=(k,v,sub='')=>'<div class="card stat"><div class="label">'+esc(k)+'</div><div class="value">'+esc(fmt(v))+'</div>'+(sub?'<div class="sub">'+esc(sub)+'</div>':'')+'</div>';
+const bars=items=>{const max=Math.max(1,...items.map(x=>num(x.value)??0));return items.map(x=>'<div class="barrow"><div class="barname" title="'+esc(x.name)+'">'+esc(x.name)+'</div><div class="barbg" role="meter" aria-label="'+esc(x.name)+'" aria-valuemin="0" aria-valuemax="'+max+'" aria-valuenow="'+(num(x.value)??0)+'"><div class="bar" style="width:'+Math.max(0,num(x.value)??0)/max*100+'%"></div></div><div class="barvalue">'+esc(fmt(num(x.value)))+'</div></div>').join('')||'<div class="empty">No hay estadísticas registradas.</div>'};
+const season=new URLSearchParams(location.search).get('t');let D;const tabs=['Resumen','Jugadores','Partidos','Clasificación'];
+const matchFor=g=>D.matches.find(m=>m.phase===g.phase&&m.round===g.round);
+const own=m=>m.home==='AMOROS'?num(m.hs):num(m.as_);
+const opp=m=>m.home==='AMOROS'?num(m.as_):num(m.hs);
+const played=m=>num(m.hs)!==null&&num(m.as_)!==null;
+const score=m=>played(m)?m.hs+' – '+m.as_:(m.status||((m.home==='DESCANSA'||m.away==='DESCANSA')?'Descanso':'Sin marcador'));
+const playerStats=p=>({p,n:p.games.length,points:sum(p.games,'points'),seconds:sum(p.games,'seconds'),ft:sum(p.games,'ft'),attempts:sum(p.games,'attempts'),two:sum(p.games,'two'),three:sum(p.games,'three'),fouls:sum(p.games,'fouls'),plus:sum(p.games,'plus'),rating:sum(p.games,'rating')});
+function render(t){
+ $('tabs').innerHTML=tabs.map(x=>'<button class="tab '+(x===t?'active':'')+'" onclick="render(\''+x+'\')">'+esc(x)+'</button>').join('');
+ let html='',ms=D.matches.filter(played),ps=D.players.map(playerStats).sort((a,b)=>(b.points??-1)-(a.points??-1));
+ if(t==='Resumen'){
+  const recent=[...ms].reverse().slice(0,5);
+  html='<div class="grid" id="summaryCards">'+stat('Partidos',ms.length)+stat('Victorias',ms.filter(m=>own(m)>opp(m)).length,'Según marcador de pista')+stat('Derrotas',ms.filter(m=>own(m)<opp(m)).length,'Según marcador de pista')+stat('Puntos',ms.reduce((a,m)=>a+own(m),0),'Anotados por el equipo')+'</div><div class="two-col"><div class="card"><h2 class="section-title" style="margin-top:0">Máximos anotadores</h2>'+bars(ps.filter(x=>x.points>0).slice(0,10).map(x=>({name:x.p.name,value:x.points})))+'</div><div class="card"><h2 class="section-title" style="margin-top:0">Últimos resultados registrados</h2>'+recent.map(m=>'<div class="recent"><div class="row"><strong>'+esc(m.home)+' – '+esc(m.away)+'</strong><span class="badge">'+esc(score(m))+'</span></div><div class="note">'+esc(m.phase)+' · '+esc(m.round)+(m.date?' · '+esc(m.date):'')+'</div></div>').join('')+'</div></div>';
+ }
+ if(t==='Jugadores'){
+  const headers=['Dorsal','Jugador','PJ con minutos','Puntos','Media puntos','Minutos','Media min.','TL anot.','TL lanz.','% TL','T2','T3','Faltas','+/−',...(D.fb?['Valoración']:[])];
+  html='<h2 class="section-title" style="margin-top:0">Estadísticas por jugador</h2><div class="row"><label for="player">Seleccionar jugador</label><select class="control" id="player"></select></div><div id="detail" class="card" style="margin-top:14px"></div><h2>Plantilla y acumulados</h2>'+table(headers,ps.map(x=>[x.p.number,x.p.name,x.n,x.points,x.n&&x.points!=null?x.points/x.n:null,x.seconds==null?null:x.seconds/60,x.n&&x.seconds!=null?x.seconds/60/x.n:null,x.ft,x.attempts,pct(x.ft,x.attempts),x.two,x.three,x.fouls,x.plus,...(D.fb?[x.rating]:[])]));
+ }
+ if(t==='Partidos'){
+  for(const phase of ['Liga regular','Play-off'])html+='<h2>'+phase+'</h2>'+table(['Jornada','Fecha','Hora','Local','Marcador','Visitante','Sede'],D.matches.filter(m=>m.phase===phase).map(m=>[m.round,m.date,m.time,m.home,score(m),m.away,m.venue]));
+ }
+ if(t==='Clasificación'){
+  for(const [phase,rows] of Object.entries(D.classes)){html+='<h2>'+esc(phase)+'</h2>'+table(D.fb?['Pos.','Equipo','Puntos','PJ','PG','PP','PE','% PG','PF','PC','Dif.','Media PF','Media PC','Media dif.']:['Pos.','Equipo','PJ','PG','PP','PE','% PG','Media PF','Media PC','Media dif.'],rows.map(r=>r.map((v,i)=>i===(D.fb?7:6)&&typeof v==='number'?(v*100).toFixed(1)+'%':v)));}
+  html+='<h2>Clasificación final de temporada</h2>'+table(['Pos.','Equipo'],D.final);
+ }
+ if(['Partidos','Resumen'].includes(t)&&D.notes?.length){html+='<div class="note">'+D.notes.map(n=>'<p>'+esc(n)+'</p>').join('')+'</div>';}
+ $('content').innerHTML=html;
+ if(t==='Jugadores'){
+  const s=$('player');D.players.forEach((p,i)=>s.add(new Option('#'+p.number+' · '+p.name,i)));
+  function detail(){
+   const p=D.players[Number(s.value)],x=playerStats(p);
+   $('detail').innerHTML='<div class="playerhead"><div class="historico-number">#'+esc(p.number)+'</div><div><h2>'+esc(p.name)+'</h2><p>'+x.n+' partidos con minutos</p></div></div><div class="grid" style="margin-top:18px">'+[
+    ['Puntos',x.points],['Puntos/partido',x.n&&x.points!=null?x.points/x.n:null],['Media minutos',x.n&&x.seconds!=null?x.seconds/60/x.n:null],['% tiros libres',pct(x.ft,x.attempts)],['Minutos',x.seconds==null?null:x.seconds/60],['Tiros de 2',x.two],['Tiros de 3',x.three],['Tiros libres',x.ft!=null&&x.attempts!=null?x.ft+' / '+x.attempts:null],['Faltas',x.fouls],['+/−',x.plus],...(D.fb?[['Valoración',x.rating]]:[])
+   ].map(([k,v])=>stat(k,v)).join('')+'</div><h3 class="section-title">Puntos por partido</h3>'+bars(p.games.map(g=>({name:(g.phase==='Play-off'?'PO · ':'')+g.round+' · '+g.opponent,value:g.points})))+'<h3 class="section-title">Detalle de partidos</h3>'+table(['Fase','Jornada','Fecha','Rival','Minutos','Puntos','TL anot.','TL lanz.','% TL','T2','T3','Faltas','+/−',...(D.fb?['Valoración']:[])],p.games.map(g=>[g.phase,g.round,g.date??matchFor(g)?.date,g.opponent,num(g.seconds)==null?null:num(g.seconds)/60,num(g.points),num(g.ft),num(g.attempts),pct(num(g.ft),num(g.attempts)),num(g.two),num(g.three),num(g.fouls),num(g.plus),...(D.fb?[num(g.rating)]:[])]));
+  }
+  s.onchange=detail;detail();
+ }
+}
+if(['23-24','24-25','25-26'].includes(season))fetch('historico_'+season.replace('-','')+'.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{D=d;$('heading').textContent='MARIANISTAS AMORÓS · '+d.category.toUpperCase();$('sub').textContent='Temporada 20'+season.replace('-','/20')+' · '+(d.fb?'FBM DATA':'SWISH DATA');render('Resumen')}).catch(err=>{$('content').textContent='No se pudo cargar el histórico.';console.error(err)});else $('content').textContent='Temporada no válida.';
+</script></html>
