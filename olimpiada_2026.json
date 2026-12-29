@@ -1,0 +1,889 @@
+{
+  "event": "47.ª Olimpiada Marianista Vitoria-Gasteiz 2026",
+  "category": "Alevín masculino · Baloncesto",
+  "source": "OLIMPIADA 2026 VITORIA(2).xlsx",
+  "updated": "30/12/2026",
+  "groupDates": "27–28/12/2026",
+  "groups": [
+    {
+      "name": "A",
+      "teams": [
+        "Vitoria-Gasteiz",
+        "Valladolid",
+        "San Felipe Neri"
+      ],
+      "standings": [
+        {
+          "position": 1,
+          "team": "Valladolid",
+          "points": 6,
+          "played": 2,
+          "wins": 2,
+          "losses": 0,
+          "scored": 110,
+          "conceded": 28,
+          "difference": 82
+        },
+        {
+          "position": 2,
+          "team": "Vitoria-Gasteiz",
+          "points": 4,
+          "played": 2,
+          "wins": 1,
+          "losses": 1,
+          "scored": 60,
+          "conceded": 93,
+          "difference": -33
+        },
+        {
+          "position": 3,
+          "team": "San Felipe Neri",
+          "points": 2,
+          "played": 2,
+          "wins": 0,
+          "losses": 2,
+          "scored": 44,
+          "conceded": 93,
+          "difference": -49
+        }
+      ],
+      "matches": [
+        {
+          "number": null,
+          "phase": "Grupo A",
+          "date": "27–28/12/2026",
+          "home": "Vitoria-Gasteiz",
+          "away": "Valladolid",
+          "homeScore": 18,
+          "awayScore": 59,
+          "time": "14:00",
+          "court": 1
+        },
+        {
+          "number": null,
+          "phase": "Grupo A",
+          "date": "27–28/12/2026",
+          "home": "San Felipe Neri",
+          "away": "Valladolid",
+          "homeScore": 10,
+          "awayScore": 51,
+          "time": "09:00",
+          "court": 2
+        },
+        {
+          "number": null,
+          "phase": "Grupo A",
+          "date": "27–28/12/2026",
+          "home": "Vitoria-Gasteiz",
+          "away": "San Felipe Neri",
+          "homeScore": 42,
+          "awayScore": 34,
+          "time": "11:00",
+          "court": 2
+        }
+      ]
+    },
+    {
+      "name": "B",
+      "teams": [
+        "Amorós",
+        "El Pilar Madrid",
+        "Santa María Madrid"
+      ],
+      "standings": [
+        {
+          "position": 1,
+          "team": "Amorós",
+          "points": 6,
+          "played": 2,
+          "wins": 2,
+          "losses": 0,
+          "scored": 122,
+          "conceded": 26,
+          "difference": 96
+        },
+        {
+          "position": 2,
+          "team": "El Pilar Madrid",
+          "points": 4,
+          "played": 2,
+          "wins": 1,
+          "losses": 1,
+          "scored": 62,
+          "conceded": 103,
+          "difference": -41
+        },
+        {
+          "position": 3,
+          "team": "Santa María Madrid",
+          "points": 2,
+          "played": 2,
+          "wins": 0,
+          "losses": 2,
+          "scored": 34,
+          "conceded": 89,
+          "difference": -55
+        }
+      ],
+      "matches": [
+        {
+          "number": null,
+          "phase": "Grupo B",
+          "date": "27–28/12/2026",
+          "home": "Amorós",
+          "away": "El Pilar Madrid",
+          "homeScore": 75,
+          "awayScore": 20,
+          "time": "12:45",
+          "court": 2
+        },
+        {
+          "number": null,
+          "phase": "Grupo B",
+          "date": "27–28/12/2026",
+          "home": "Santa María Madrid",
+          "away": "Amorós",
+          "homeScore": 6,
+          "awayScore": 47,
+          "time": "17:45",
+          "court": 2
+        },
+        {
+          "number": null,
+          "phase": "Grupo B",
+          "date": "27–28/12/2026",
+          "home": "Santa María Madrid",
+          "away": "El Pilar Madrid",
+          "homeScore": 28,
+          "awayScore": 42,
+          "time": "09:00",
+          "court": 1
+        }
+      ]
+    },
+    {
+      "name": "C",
+      "teams": [
+        "Ciudad Real",
+        "Zaragoza",
+        "Valencia"
+      ],
+      "standings": [
+        {
+          "position": 1,
+          "team": "Zaragoza",
+          "points": 6,
+          "played": 2,
+          "wins": 2,
+          "losses": 0,
+          "scored": 115,
+          "conceded": 53,
+          "difference": 62
+        },
+        {
+          "position": 2,
+          "team": "Valencia",
+          "points": 4,
+          "played": 2,
+          "wins": 1,
+          "losses": 1,
+          "scored": 75,
+          "conceded": 91,
+          "difference": -16
+        },
+        {
+          "position": 3,
+          "team": "Ciudad Real",
+          "points": 2,
+          "played": 2,
+          "wins": 0,
+          "losses": 2,
+          "scored": 61,
+          "conceded": 107,
+          "difference": -46
+        }
+      ],
+      "matches": [
+        {
+          "number": null,
+          "phase": "Grupo C",
+          "date": "27–28/12/2026",
+          "home": "Ciudad Real",
+          "away": "Zaragoza",
+          "homeScore": 24,
+          "awayScore": 61,
+          "time": "11:30",
+          "court": 2
+        },
+        {
+          "number": null,
+          "phase": "Grupo C",
+          "date": "27–28/12/2026",
+          "home": "Valencia",
+          "away": "Zaragoza",
+          "homeScore": 29,
+          "awayScore": 54,
+          "time": "16:30",
+          "court": 2
+        },
+        {
+          "number": null,
+          "phase": "Grupo C",
+          "date": "27–28/12/2026",
+          "home": "Valencia",
+          "away": "Ciudad Real",
+          "homeScore": 46,
+          "awayScore": 37,
+          "time": "16:30",
+          "court": 1
+        }
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "name": "Triangular de segundos",
+      "matches": [
+        {
+          "number": 1,
+          "phase": "Triangular de segundos",
+          "date": "29/12/2026",
+          "home": "Vitoria-Gasteiz",
+          "away": "El Pilar Madrid",
+          "homeScore": 16,
+          "awayScore": 18,
+          "time": "11:00",
+          "court": 1
+        },
+        {
+          "number": 2,
+          "phase": "Triangular de segundos",
+          "date": "29/12/2026",
+          "home": "El Pilar Madrid",
+          "away": "Valencia",
+          "homeScore": 10,
+          "awayScore": 22,
+          "time": "11:30",
+          "court": 1
+        },
+        {
+          "number": 3,
+          "phase": "Triangular de segundos",
+          "date": "29/12/2026",
+          "home": "Valencia",
+          "away": "Vitoria-Gasteiz",
+          "homeScore": 26,
+          "awayScore": 21,
+          "time": "12:00",
+          "court": 1
+        }
+      ],
+      "standings": [
+        {
+          "position": 1,
+          "team": "Valencia",
+          "points": 6
+        },
+        {
+          "position": 2,
+          "team": "El Pilar Madrid",
+          "points": 4
+        },
+        {
+          "position": 3,
+          "team": "Vitoria-Gasteiz",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "name": "Triangular del 7.º al 9.º puesto",
+      "matches": [
+        {
+          "number": 4,
+          "phase": "Triangular del 7.º al 9.º puesto",
+          "date": "29/12/2026",
+          "home": "San Felipe Neri",
+          "away": "Santa María Madrid",
+          "homeScore": 28,
+          "awayScore": 15,
+          "time": "14:00",
+          "court": 1
+        },
+        {
+          "number": 5,
+          "phase": "Triangular del 7.º al 9.º puesto",
+          "date": "29/12/2026",
+          "home": "Santa María Madrid",
+          "away": "Ciudad Real",
+          "homeScore": 17,
+          "awayScore": 16,
+          "time": "14:30",
+          "court": 1
+        },
+        {
+          "number": 6,
+          "phase": "Triangular del 7.º al 9.º puesto",
+          "date": "29/12/2026",
+          "home": "Ciudad Real",
+          "away": "San Felipe Neri",
+          "homeScore": 35,
+          "awayScore": 25,
+          "time": "15:00",
+          "court": 1
+        }
+      ],
+      "standings": [
+        {
+          "position": 7,
+          "team": "Ciudad Real",
+          "points": 4
+        },
+        {
+          "position": 8,
+          "team": "San Felipe Neri",
+          "points": 4
+        },
+        {
+          "position": 9,
+          "team": "Santa María Madrid",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "name": "Semifinales",
+      "matches": [
+        {
+          "number": 7,
+          "phase": "Semifinales",
+          "date": "29/12/2026",
+          "home": "Valladolid",
+          "away": "Zaragoza",
+          "homeScore": 54,
+          "awayScore": 44,
+          "time": "16:00",
+          "court": 1
+        },
+        {
+          "number": 8,
+          "phase": "Semifinales",
+          "date": "29/12/2026",
+          "home": "Amorós",
+          "away": "Valencia",
+          "homeScore": 46,
+          "awayScore": 17,
+          "time": "18:30",
+          "court": 1
+        }
+      ]
+    },
+    {
+      "name": "Partidos por el podio",
+      "matches": [
+        {
+          "number": null,
+          "phase": "3.º y 4.º puesto",
+          "date": "30/12/2026",
+          "home": "Zaragoza",
+          "away": "Valencia",
+          "homeScore": null,
+          "awayScore": null,
+          "time": "09:00",
+          "court": 1
+        },
+        {
+          "number": null,
+          "phase": "Final",
+          "date": "30/12/2026",
+          "home": "Valladolid",
+          "away": "Amorós",
+          "homeScore": null,
+          "awayScore": null,
+          "time": "10:30",
+          "court": 1
+        }
+      ]
+    }
+  ],
+  "playerGames": [
+    {
+      "id": "partido-1",
+      "name": "Amorós – El Pilar Madrid",
+      "date": "27–28/12/2026",
+      "played": true,
+      "statsAvailable": true,
+      "players": [
+        {
+          "number": 0,
+          "name": "MATTEO PETER",
+          "points": 8,
+          "two": 3,
+          "three": 0,
+          "ftMade": 2,
+          "ftAtt": 4,
+          "ftPct": 0.5,
+          "fouls": 1
+        },
+        {
+          "number": 7,
+          "name": "PABLO SANTOS",
+          "points": 9,
+          "two": 4,
+          "three": 0,
+          "ftMade": 1,
+          "ftAtt": 2,
+          "ftPct": 0.5,
+          "fouls": 0
+        },
+        {
+          "number": 8,
+          "name": "ENZO FERNANDEZ",
+          "points": 10,
+          "two": 4,
+          "three": 0,
+          "ftMade": 2,
+          "ftAtt": 2,
+          "ftPct": 1.0,
+          "fouls": 3
+        },
+        {
+          "number": 9,
+          "name": "PABLO SANCHEZ",
+          "points": 2,
+          "two": 1,
+          "three": 0,
+          "ftMade": 0,
+          "ftAtt": 0,
+          "ftPct": null,
+          "fouls": 2
+        },
+        {
+          "number": 11,
+          "name": "PABLO HERNANDEZ",
+          "points": 3,
+          "two": 1,
+          "three": 0,
+          "ftMade": 1,
+          "ftAtt": 2,
+          "ftPct": 0.5,
+          "fouls": 0
+        },
+        {
+          "number": 15,
+          "name": "VICTOR GIL",
+          "points": 19,
+          "two": 6,
+          "three": 1,
+          "ftMade": 4,
+          "ftAtt": 9,
+          "ftPct": 0.44444444,
+          "fouls": 2
+        },
+        {
+          "number": 20,
+          "name": "HUGO RODRIGUEZ",
+          "points": 2,
+          "two": 1,
+          "three": 0,
+          "ftMade": 0,
+          "ftAtt": 0,
+          "ftPct": null,
+          "fouls": 0
+        },
+        {
+          "number": 23,
+          "name": "MIGUEL ESTEBAN",
+          "points": 0,
+          "two": 0,
+          "three": 0,
+          "ftMade": 0,
+          "ftAtt": 0,
+          "ftPct": null,
+          "fouls": 1
+        },
+        {
+          "number": 77,
+          "name": "DIEGO GALVAN",
+          "points": 7,
+          "two": 1,
+          "three": 0,
+          "ftMade": 5,
+          "ftAtt": 7,
+          "ftPct": 0.71428571,
+          "fouls": 1
+        },
+        {
+          "number": 99,
+          "name": "GUILLERMO PICADO",
+          "points": 15,
+          "two": 5,
+          "three": 0,
+          "ftMade": 5,
+          "ftAtt": 7,
+          "ftPct": 0.71428571,
+          "fouls": 3
+        }
+      ]
+    },
+    {
+      "id": "partido-2",
+      "name": "Santa María Madrid – Amorós",
+      "date": "27–28/12/2026",
+      "played": true,
+      "statsAvailable": true,
+      "players": [
+        {
+          "number": 0,
+          "name": "MATTEO PETER",
+          "points": 0,
+          "two": 0,
+          "three": 0,
+          "ftMade": 0,
+          "ftAtt": 0,
+          "ftPct": null,
+          "fouls": 0
+        },
+        {
+          "number": 7,
+          "name": "PABLO SANTOS",
+          "points": 4,
+          "two": 2,
+          "three": 0,
+          "ftMade": 0,
+          "ftAtt": 1,
+          "ftPct": 0.0,
+          "fouls": 0
+        },
+        {
+          "number": 8,
+          "name": "ENZO FERNANDEZ",
+          "points": 7,
+          "two": 2,
+          "three": 1,
+          "ftMade": 0,
+          "ftAtt": 1,
+          "ftPct": 0.0,
+          "fouls": 4
+        },
+        {
+          "number": 9,
+          "name": "PABLO SANCHEZ",
+          "points": 4,
+          "two": 2,
+          "three": 0,
+          "ftMade": 0,
+          "ftAtt": 2,
+          "ftPct": 0.0,
+          "fouls": 0
+        },
+        {
+          "number": 11,
+          "name": "PABLO HERNANDEZ",
+          "points": 6,
+          "two": 3,
+          "three": 0,
+          "ftMade": 0,
+          "ftAtt": 0,
+          "ftPct": null,
+          "fouls": 0
+        },
+        {
+          "number": 15,
+          "name": "VICTOR GIL",
+          "points": 11,
+          "two": 3,
+          "three": 1,
+          "ftMade": 2,
+          "ftAtt": 6,
+          "ftPct": 0.33333333,
+          "fouls": 1
+        },
+        {
+          "number": 20,
+          "name": "HUGO RODRIGUEZ",
+          "points": 5,
+          "two": 2,
+          "three": 0,
+          "ftMade": 1,
+          "ftAtt": 2,
+          "ftPct": 0.5,
+          "fouls": 2
+        },
+        {
+          "number": 23,
+          "name": "MIGUEL ESTEBAN",
+          "points": 2,
+          "two": 1,
+          "three": 0,
+          "ftMade": 0,
+          "ftAtt": 0,
+          "ftPct": null,
+          "fouls": 3
+        },
+        {
+          "number": 77,
+          "name": "DIEGO GALVAN",
+          "points": 6,
+          "two": 3,
+          "three": 0,
+          "ftMade": 0,
+          "ftAtt": 0,
+          "ftPct": null,
+          "fouls": 1
+        },
+        {
+          "number": 99,
+          "name": "GUILLERMO PICADO",
+          "points": 2,
+          "two": 1,
+          "three": 0,
+          "ftMade": 0,
+          "ftAtt": 0,
+          "ftPct": null,
+          "fouls": 1
+        }
+      ]
+    },
+    {
+      "id": "partido-3",
+      "name": "Semifinal · Amorós – Valencia",
+      "date": "29/12/2026",
+      "played": true,
+      "statsAvailable": false,
+      "players": [
+        {
+          "number": 0,
+          "name": "MATTEO PETER",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 7,
+          "name": "PABLO SANTOS",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 8,
+          "name": "ENZO FERNANDEZ",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 9,
+          "name": "PABLO SANCHEZ",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 11,
+          "name": "PABLO HERNANDEZ",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 15,
+          "name": "VICTOR GIL",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 20,
+          "name": "HUGO RODRIGUEZ",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 23,
+          "name": "MIGUEL ESTEBAN",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 77,
+          "name": "DIEGO GALVAN",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 99,
+          "name": "GUILLERMO PICADO",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        }
+      ]
+    },
+    {
+      "id": "partido-4",
+      "name": "Final · Valladolid – Amorós",
+      "date": "30/12/2026",
+      "played": false,
+      "statsAvailable": false,
+      "players": [
+        {
+          "number": 0,
+          "name": "MATTEO PETER",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 7,
+          "name": "PABLO SANTOS",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 8,
+          "name": "ENZO FERNANDEZ",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 9,
+          "name": "PABLO SANCHEZ",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 11,
+          "name": "PABLO HERNANDEZ",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 15,
+          "name": "VICTOR GIL",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 20,
+          "name": "HUGO RODRIGUEZ",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 23,
+          "name": "MIGUEL ESTEBAN",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 77,
+          "name": "DIEGO GALVAN",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        },
+        {
+          "number": 99,
+          "name": "GUILLERMO PICADO",
+          "points": null,
+          "two": null,
+          "three": null,
+          "ftMade": null,
+          "ftAtt": null,
+          "ftPct": null,
+          "fouls": null
+        }
+      ]
+    }
+  ],
+  "champion": null,
+  "note": "En el Excel (B8), figura Valencia como 1.º del grupo A. Se muestra Valladolid, que pertenece a ese grupo, ganó ambos partidos y disputó la semifinal; Valencia es 2.º del grupo C."
+}
